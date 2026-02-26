@@ -139,6 +139,7 @@ class Payment(models.Model):
     def __str__(self):
         return f"Payment for {self.job.title}"
     
+    
 
     
 
